@@ -1,40 +1,90 @@
+view Demo video[https://drive.google.com/file/d/1_t3JgwFQh6tHNos_HGNOOhu_3wFKVA7u/view?usp=sharing]
 
 # Future Interns - Task 1
 
+# 🌐 Future Interns - Task 1
+
 ## 📌 Project Title
-Smart Student Resource Hub
+
+Mithula Portfolio Website
 
 ## 🚀 Project Overview
-The Smart Student Resource Hub is a platform designed to help students access learning resources, study materials, and educational tools in one place. The project aims to improve productivity and simplify resource management for students.
 
-This project was developed as part of my Future Interns Internship Program.
+The Mithula Portfolio Website is a personal portfolio designed to showcase my skills, projects, achievements, certifications, and contact information in a professional and visually appealing manner.
+
+This project was developed as part of the **Future Interns Internship Program**.
+
+## 🎥 Demo Video
+
+👉 **Watch Demo Video:**
+https://drive.google.com/file/d/1_t3JgwFQh6tHNos_HGNOOhu_3wFKVA7u/view?usp=sharing
 
 ## ✨ Features
-- User Authentication (Login/Signup)
-- Resource Sharing and Management
-- Easy Navigation Dashboard
-- Search Functionality
-- Responsive Design
-- Student-Friendly Interface
+
+* 🏠 Modern Landing Page
+* 👤 About Me Section
+* 💻 Skills Showcase
+* 🚀 Projects Portfolio
+* 🏆 Certifications & Achievements
+* 📞 Contact Section
+* 📱 Fully Responsive Design
+* 🎨 Modern UI/UX Design
 
 ## 🛠️ Technologies Used
-- HTML
-- CSS
-- JavaScript
-- MySQL
 
-## 🎥 Demo
-The project demonstration video is available in this repository.
+| Category   | Technology            |
+| ---------- | --------------------- |
+| Frontend   | HTML, CSS, JavaScript |
+| Styling    | CSS3                  |
+| Deployment | GitHub                |
+
+## 📂 Project Structure
+
+```text id="1nq3tb"
+portfolio-website/
+│
+├── index.html
+├── css/
+├── js/
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+└── README.md
+```
+
+## 🎯 Objectives
+
+* Build a professional online presence
+* Showcase technical skills and projects
+* Improve frontend development skills
+* Create a responsive and attractive portfolio
 
 ## 📚 Learning Outcomes
-- Frontend Development
-- Database Design
-- User Authentication
-- Web Application Development
-- Project Documentation
+
+✅ Responsive Web Design
+
+✅ Frontend Development
+
+✅ UI/UX Design Principles
+
+✅ Git & GitHub Workflow
+
+✅ Project Deployment
+
+## 🏢 Internship Details
+
+**Program:** Future Interns Internship
+
+**Task:** Task 1 – Portfolio Website
 
 ## 👨‍💻 Author
-Mithula
 
-## 🏢 Internship
-Future Interns Internship Program
+**Mithula**
+
+🔗 GitHub: https://github.com/Mithula1410
+
+## ⭐ Acknowledgement
+
+This project was developed as part of the Future Interns Internship Program to enhance web development skills and create a professional portfolio website.
+
